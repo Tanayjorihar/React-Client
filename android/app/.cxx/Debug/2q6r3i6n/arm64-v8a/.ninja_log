@@ -1,0 +1,14 @@
+# ninja log v5
+62	2066	0	D:/code/react native/MyApp/android/app/.cxx/Debug/2q6r3i6n/arm64-v8a/CMakeFiles/cmake.verify_globs	ded0ade37f34359c
+1727	20492	7980207754434596	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/392e6cb13cffc55b5f53f646e184f212/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	9309c43b9b4d80e6
+1475	21393	7980207763323810	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/827573733ddc87f025dc221df09df013/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	4cc5f627e55e78e5
+1861	22313	7980207772299300	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/2871c78e476587dd12870d582dfbde0c/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	10145bb21d9f7156
+27	25120	7980207800444457	CMakeFiles/appmodules.dir/OnLoad.cpp.o	dbef9d0d48593775
+634	37048	7980207919690005	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/320e4e3fbe3d19ed81b139577050a737/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	b97d73d0aad9f85c
+1629	37961	7980207928959529	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/827573733ddc87f025dc221df09df013/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	4084729e3fe6d342
+1457	38796	7980207936753061	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/392e6cb13cffc55b5f53f646e184f212/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	2f3aabc095f81012
+1500	41118	7980207959969478	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/ce8858c09ebdc7371e846960be4f8c96/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	5cca3f059e21dfdb
+2	42499	7980207973671289	CMakeFiles/appmodules.dir/D_/code/react_native/MyApp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	d1cd2517269f7f0c
+1311	42933	7980207978513376	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/9fb4f96a72498e95aa5658bd1386be29/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	99ab950c53ccb8de
+42935	43332	7980207981709307	D:/code/react native/MyApp/android/app/build/intermediates/cxx/Debug/2q6r3i6n/obj/arm64-v8a/libreact_codegen_safeareacontext.so	7c811c01d7e937c0
+43333	43678	7980207985428506	D:/code/react native/MyApp/android/app/build/intermediates/cxx/Debug/2q6r3i6n/obj/arm64-v8a/libappmodules.so	d15b3f72d4d95912

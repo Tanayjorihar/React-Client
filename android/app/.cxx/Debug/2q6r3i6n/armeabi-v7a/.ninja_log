@@ -1,0 +1,14 @@
+# ninja log v5
+5	68	0	D:/code/react native/MyApp/android/app/.cxx/Debug/2q6r3i6n/armeabi-v7a/CMakeFiles/cmake.verify_globs	6db0693dcc402a25
+97	9755	7980208271073683	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/392e6cb13cffc55b5f53f646e184f212/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	2e143c9cacf9ec73
+56	11504	7980208286006871	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/827573733ddc87f025dc221df09df013/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	f9aef1fd986fe64f
+125	12742	7980208300739872	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/2871c78e476587dd12870d582dfbde0c/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	9f1bcb913b672ea6
+17	14820	7980208321469874	CMakeFiles/appmodules.dir/OnLoad.cpp.o	825a155dcc421803
+43	17512	7980208348467623	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/9fb4f96a72498e95aa5658bd1386be29/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	8a27b9eef2734327
+111	17883	7980208352379546	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/827573733ddc87f025dc221df09df013/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	79ae8c3f1ad2f6f0
+82	20718	7980208380353269	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/392e6cb13cffc55b5f53f646e184f212/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	8e179332cd4f023
+68	21414	7980208387229177	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/6ee9e346b72f927860868b353af726b0/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	a509abea32c4a879
+30	23489	7980208407940778	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/da22793d3d38637c9f834f1400ab3e3c/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	eb78e1363e800b45
+2	23613	7980208409076199	CMakeFiles/appmodules.dir/D_/code/react_native/MyApp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	5f2f506ac9f5fff0
+23490	23870	7980208411283691	D:/code/react native/MyApp/android/app/build/intermediates/cxx/Debug/2q6r3i6n/obj/armeabi-v7a/libreact_codegen_safeareacontext.so	b93b8e564f22a58b
+23871	24274	7980208415579695	D:/code/react native/MyApp/android/app/build/intermediates/cxx/Debug/2q6r3i6n/obj/armeabi-v7a/libappmodules.so	e3cddc39f11a1b99

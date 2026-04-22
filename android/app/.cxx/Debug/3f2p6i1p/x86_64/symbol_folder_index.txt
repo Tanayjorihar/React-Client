@@ -1,0 +1,1 @@
+D:\code\react native\React-Client\android\app\build\intermediates\cxx\Debug\3f2p6i1p\obj\x86_64

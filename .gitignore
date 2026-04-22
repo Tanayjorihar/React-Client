@@ -1,0 +1,22 @@
+# Add Firebase config
+android/app/google-services.json
+
+# Logs
+*.log
+
+# Android
+android/app/build/
+android/build/
+android/app/debug.keystore
+
+# Node
+node_modules/
+npm-debug.log.*
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
