@@ -1,4 +1,4 @@
-import database from '@react-native-firebase/realtime-database';
+import database from '@react-native-firebase/database';
 import { useEffect, useState, useRef } from 'react';
 
 /**
